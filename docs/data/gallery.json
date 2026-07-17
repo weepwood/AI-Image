@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-07-17",
+  "items": [
+    {
+      "id": "2026-07-17-pink-guava-folder-icon",
+      "title": "粉红番石榴文件夹图标",
+      "date": "2026-07-17",
+      "image": "artworks/2026/07/17/pink-guava-folder-icon/image.webp",
+      "preview": "artworks/2026/07/17/pink-guava-folder-icon/preview.webp",
+      "prompt": "artworks/2026/07/17/pink-guava-folder-icon/prompt.md",
+      "metadata": "artworks/2026/07/17/pink-guava-folder-icon/metadata.json",
+      "tags": [
+        "水果",
+        "番石榴",
+        "文件夹图标",
+        "轻拟物",
+        "粉红",
+        "黑色背景"
+      ]
+    }
+  ]
+}
