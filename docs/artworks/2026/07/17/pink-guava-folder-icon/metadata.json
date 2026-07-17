@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-07-17-pink-guava-folder-icon",
+  "title": "粉红番石榴文件夹图标",
+  "slug": "pink-guava-folder-icon",
+  "createdAt": "2026-07-17",
+  "generator": "OpenAI image generation",
+  "dimensions": {
+    "width": 256,
+    "height": 256
+  },
+  "aspectRatio": "1:1",
+  "files": {
+    "archive": {
+      "name": "image.webp",
+      "format": "webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "f0724b95b42cefb7082dd787772644cdfcf718c86531a0168bec6daf5cd492db"
+    },
+    "preview": {
+      "name": "preview.webp",
+      "format": "webp",
+      "width": 256,
+      "height": 256,
+      "sha256": "f0724b95b42cefb7082dd787772644cdfcf718c86531a0168bec6daf5cd492db"
+    }
+  },
+  "tags": [
+    "水果",
+    "番石榴",
+    "文件夹图标",
+    "轻拟物",
+    "粉红",
+    "黑色背景"
+  ],
+  "palette": [
+    "粉红",
+    "浅绿",
+    "奶白",
+    "深黑"
+  ],
+  "promptLanguages": [
+    "zh-CN",
+    "en"
+  ],
+  "sourceFormat": "png",
+  "sourceDimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "archiveNote": "This PR contains a reduced WebP display copy because the connected GitHub API cannot directly upload the 1.6 MB local PNG source. The prompt and source dimensions are preserved in metadata."
+}
